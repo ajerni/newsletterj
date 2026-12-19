@@ -250,7 +250,7 @@ newsletterj/
 | `EXA_API_KEY` | Primary search |
 | `BRAVE_API_KEY` | Search fallback |
 | `OPENROUTER_API_KEY` | Extraction + entity merge |
-| `OPENROUTER_MODEL` | e.g. `google/gemini-2.5-flash` |
+| `OPENROUTER_MODEL` | e.g. `google/gemini-3.5-flash-lite` |
 | `RESEND_API_KEY` | Newsletter delivery |
 | `NEWSLETTER_TO_EMAIL` | Comma-separated recipients |
 | `NEWSLETTER_FROM_EMAIL` | Optional sender override |
